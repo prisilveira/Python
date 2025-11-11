@@ -1,1 +1,1 @@
-final project for RediSchool course: Introduction to python.
+Python programming and Data Analysis
